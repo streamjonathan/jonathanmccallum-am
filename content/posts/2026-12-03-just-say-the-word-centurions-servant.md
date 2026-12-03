@@ -28,10 +28,10 @@ description: "ኢየሱስ አለ፦ «ሂድ፣ እንዳመንክህ ይሁን
 
 ቀጥለህ አንብብ:
 
+- [የመቶ አለቃ ባሪያ: እኔም ሥልጣን ሥር ነኝ — Matthew 8:5-13](https://jonathanmccallum-am.pages.dev/2026/11/24/the-centurions-servant/)
 - [ከነዓናዊት ሴት: ውሾችም ከፍርፋሪ ይበላሉ](https://jonathanmccallum-am.pages.dev/2026/11/24/the-canaanite-woman/)
 - [አገልጋዩ ንጉሥ፡ እግራቸውን አጠበ](https://jonathanmccallum-am.pages.dev/2026/11/24/the-servant-king/)
 - [ራህሩህ ያልሆነ ባሪያ: ብዙ ተይዞለት፣ ትንሽ ይቅር አለ](https://jonathanmccallum-am.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [በጣሪያ ውስጥ የወረደ ሽባ ሰው: ተነሥ፣ አልጋህን ይዘህ ሂድ](https://jonathanmccallum-am.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [የተፈወሰ ምጹ: ማንም የማይነካው ሰው](https://jonathanmccallum-am.pages.dev/2026/11/24/the-leper-healed/)
 
 *በዚህ ጽሑፍ ውስጥ ያሉት የመጽሐፍ ቅዱስ ጥቅሶች ለዚህ ጣቢያ የተተረጎሙ ናቸው።*
